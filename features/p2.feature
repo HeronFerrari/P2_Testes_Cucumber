@@ -15,9 +15,9 @@ Funcionalidade: Criar e Gerenciar Playlists no Spotify
     Então a playlist "Treino Pesado" deve ser exibida na minha lista de bibliotecas
     E uma mensagem de confirmação "Playlist criada" deve aparecer
 
-  Cenario: Tentar criar playlist sem nome (Nome padrão)
+  Esquema do Cenario: Tentar criar playlist sem nome (Nome padrão)
     Quando clico no botão "Criar Playlist"
-    Mas não digito nenhum nome
+    E não digito nenhum nome
     E clico em "Salvar"
     Então a playlist deve ser criada automaticamente com o nome "Minha Playlist nº 1"
 
